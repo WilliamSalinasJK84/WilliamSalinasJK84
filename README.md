@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm WilliamSalinasJK84
 
-<!--
-**WilliamSalinasJK84/WilliamSalinasJK84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · native Dutch, fluent Latvian
 
-Here are some ideas to get you started:
+> Cloud engineer | Go. Learning in public. Native Dutch, learning German. ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Kotlin & Android, Bash, OCaml, SQL & PostgreSQL, PHP, Swift
+
+### Beyond code
+
+- Never far from digital art
+- Collecting hobbies faster than time
+
+### Who am I
+
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Japanese and Hungarian
+
+### Fun fact
+
+- ⚡ I read changelogs for fun.
